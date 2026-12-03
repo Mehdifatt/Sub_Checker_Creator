@@ -2,6 +2,8 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://774c9b17-929d-464a-bff6-08fa22cc5742@91.215.43.114:443?path=%2Fgateway%2Fv1%2Fws%2F791f9a4d19f715c2ffaedfbaf99d88bd&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=session.stream-stars.org#Blindvpn%3A%3A%E2%9D%93
-vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@app-ss-95.deep-aispb-analytics.com:443?security=reality&encryption=none&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=assets-ss-95.deep-aispb-analytics.com&sid=d04a832fdfb2bc11#Blindvpn%3A%3A%E2%9D%93
-vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjEyNzAiLCJwcyI6IkJsaW5kdnBuOjrinZMiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.29.60:5555#Blindvpn%3A%3A%E2%9D%93
+ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#Blindvpn%3A%3A%E2%9D%93
+vless://ce18d0eb-5c71-41f9-96e5-1632e22456e4@195.123.240.65:443?security=reality&encryption=none&pbk=StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=19296c9f1bf9c7b1#Blindvpn%3A%3A%E2%9D%93
+vless://ea240abb-cbff-4250-a7e2-81fead273be4@166.0.25.92:443?security=reality&encryption=none&pbk=sM_GJx22-fLTXSSyhHKWZGwUUlRajZLXgg7JXo8l0gs&host=www.amazon.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=f616956add605348#Blindvpn%3A%3A%E2%9D%93
+vless://f1a04d4c-56b3-4f93-a4ec-91a5039a48bd@205.186.112.19:443?security=reality&encryption=none&pbk=cwao9PnlNhUTd19WxIKAOdAjkaqVJihY0d2WOR8I2WY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com&sid=cce23a6bce3bc925#Blindvpn%3A%3A%E2%9D%93
