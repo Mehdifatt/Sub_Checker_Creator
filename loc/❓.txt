@@ -2,5 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.119.75:40410?security=reality&encryption=none&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=explore.amd.com&sid=d24288ca#Blindvpn%3A%3A%E2%9D%93
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp#Blindvpn%3A%3A%E2%9D%93
+vless://2ef30a82-2f35-42a7-8908-da4b6124f293@8.6.112.0:443?encryption=none&fp=chrome&host=worker3.jiyaho8345.workers.dev&path=/&security=tls&sni=worker3.jiyaho8345.workers.dev&type=ws#Blindvpn%3A%3A%E2%9D%93
+vless://be5fa620-fe55-4e34-87fb-c6b50c0b90c9@154.197.64.252:443?encryption=none&fp=chrome&host=worker3.fosexej7666.workers.dev&path=/LOGZPldfDGZEtuMh&security=tls&sni=worker3.fosexej7666.workers.dev&type=ws#Blindvpn%3A%3A%E2%9D%93
+vless://e324f793-580c-43b7-9d23-58119efbcc9d@8.6.112.0:443?encryption=none&fp=chrome&host=worker3.cexop17836.workers.dev&path=/&security=tls&sni=worker3.cexop17836.workers.dev&type=ws#Blindvpn%3A%3A%E2%9D%93
