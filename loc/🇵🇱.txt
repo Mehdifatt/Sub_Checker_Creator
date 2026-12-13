@@ -2,5 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@pl5.starmy.store:443?security=reality&encryption=none&pbk=qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8&headerType=none&fp=edge&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=pl5.starmy.store&sid=0f8671ebcdfb3d6b#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:32812?security=reality&encryption=none&pbk=rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E&type=grpc&serviceName=9d0812dacc59&sni=pl2.jetstoreapp.ru&sid=d43a51d6b0196f97#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&spx=%2F%3F&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
