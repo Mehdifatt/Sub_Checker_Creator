@@ -2,7 +2,7 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://c0e3fd35-24cb-45c7-9526-868ec9916108@92.242.165.83:7823?security=reality&encryption=none&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=max.ru&sid=4326#Blindvpn%3A%3A%E2%9D%93
-vless://18805ff3-b420-45de-af18-93be14024ae8@47.251.25.74:443?security=reality&encryption=none&pbk=H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8&headerType=none&fp=chrome&allowinsecure=0&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com#Blindvpn%3A%3A%E2%9D%93
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp#Blindvpn%3A%3A%E2%9D%93
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp#Blindvpn%3A%3A%E2%9D%93
+vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?security=reality&encryption=none&pbk=xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=9c56fddf237e8eaf#Blindvpn%3A%3A%E2%9D%93
+vless://9cdf5010-1b94-4f21-8aff-62fb88a50537@45.135.194.154:443?path=%2Fconnect-main&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=45.135.194.154&type=ws&allowInsecure=0&sni=45.135.194.154#Blindvpn%3A%3A%E2%9D%93
+vless://c57dfe75-f85d-45db-a59a-56ec1563ea84@65.109.182.74:8585?security=&encryption=none&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&type=tcp#Blindvpn%3A%3A%E2%9D%93
+vless://a299e0aa-1613-476b-b488-8ee8337d9ae1@154.197.64.252:443?encryption=none&fp=chrome&host=worker3.voxili9688.workers.dev&path=/HGCmKaXbRNqpZqMv&security=tls&sni=worker3.voxili9688.workers.dev&type=ws#Blindvpn%3A%3A%E2%9D%93
