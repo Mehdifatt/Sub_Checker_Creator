@@ -2,6 +2,8 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://878df5a3-3743-433b-b8cf-8120fc62000b@188.130.139.13:8506?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=figuno.karzino-connected.com&type=tcp#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
-vless://a6730fb5-a88f-4e9d-992d-e11d19c370d9@45.198.0.190:8443?security=reality&encryption=none&pbk=Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=cd#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://232b03ee-d460-44be-95c9-75cae57d527b@31.59.159.22:443?flow=xtls-rprx-vision&fp=chrome&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=plk.milas.click&type=tcp#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://bd433ebf-41a3-44e1-98d7-4d5006b93def@31.59.159.21:443?flow=xtls-rprx-vision&fp=chrome&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=plk.milas.click&type=tcp#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://bd433ebf-41a3-44e1-98d7-4d5006b93def@plk.milas.click:443?flow=xtls-rprx-vision&fp=chrome&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=plk.milas.click&type=tcp#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://bd433ebf-41a3-44e1-98d7-4d5006b93def@31.59.159.31:443?flow=xtls-rprx-vision&fp=chrome&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=plk.milas.click&type=tcp#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
+vless://bd433ebf-41a3-44e1-98d7-4d5006b93def@31.59.159.27:443?flow=xtls-rprx-vision&fp=chrome&pbk=DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY&security=reality&sid=4fa44664f6a566d3&sni=plk.milas.click&type=tcp#Blindvpn%3A%3A%F0%9F%87%B5%F0%9F%87%B1
