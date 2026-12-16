@@ -2,4 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?path=%2Fvless%2F&security=none&encryption=none&host=SC-TheNetherlands2.09vpn.com&type=ws#Blindvpn%3A%3A%E2%9D%93
+vless://8ccfaee8-d991-4218-8062-63c7a13c45e4@141.193.213.21:2053?pcs=E85F0C8913ED6E4462C4CB2911E71A5A71096FBDB413A013854B034B9AC9A48A&path=/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=F9BSvu236EAzej6BZd.O54BrF3D6U.wOrkerS.dev#Blindvpn%3A%3A%E2%9D%93
