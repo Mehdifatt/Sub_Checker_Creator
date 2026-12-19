@@ -2,4 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d1qgbph83a8fw2.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d1qgbph83a8fw2.cloudfront.net#Blindvpn%3A%3A%E2%9D%93
+vless://cd78f948-69a7-43e6-b1b3-fa09eba50d5d@83.243.86.189:443?security=reality&alpn=h3&encryption=none&pbk=jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk&headerType=none&fp=chrome&type=tcp&sni=www.tradingview.com&sid=3d6eb45b18abfd6a#Blindvpn%3A%3A%E2%9D%93
+vmess://eyJ2IjoiMiIsInBzIjoiQmxpbmR2cG46OuKdkyIsImFkZCI6IjEyOS4xNDYuMTQzLjgwIiwicG9ydCI6IjQ4MTExIiwiaWQiOiJkNDYwM2NjMi1lMGVlLTQ2NTEtODNmNS0xZGI1YjcxNjgxNzciLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6IiIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiIsImluc2VjdXJlIjoiIiwicGNzIjoiIiwidmNuIjoiIiwiZWNoIjoiIiwicHF2IjoiIn0
