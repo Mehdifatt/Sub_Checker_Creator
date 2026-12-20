@@ -2,4 +2,8 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vmess://eyJhZGQiOiI0NS44My44NC42NiIsImFpZCI6IjAiLCJpZCI6IjEzNzBiNTkxLWYyODUtNGYxNS04MzUyLTNjMGU0ZDExZjI4MiIsIm5ldCI6InRjcCIsInBvcnQiOjY2MCwicHMiOiJCbGluZHZwbjo68J+Hq/Cfh64iLCJzY3kiOiJhdXRvIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vmess://eyJ2IjoiMiIsInBzIjoiQmxpbmR2cG46OvCfh6vwn4euIiwiYWRkIjoiMTA3LjE0OS4zNS42IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20iLCJhbHBuIjoiIiwiZnAiOiIiLCJpbnNlY3VyZSI6IjAiLCJ2Y24iOiIiLCJwY3MiOiIifQ
+vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?security=reality&encryption=none&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&host=%2F%3FTELEGRAM---i10VPN&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi.nepulsed.org&sid=2d68a3ea032368b8#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://eb7bd084-cae5-4466-8045-8ea041e1fdf2@48.102.8.126:8443?security=tls&encryption=none&insecure=0&host=toys.mrfilter.cv&fp=chrome&type=ws&allowInsecure=0&sni=toys.mrfilter.cv#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?security=reality&encryption=none&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi.nepulsed.org&sid=2d68a3ea032368b8#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%AE
+vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?security=reality&encryption=none&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&host=/?TELEGRAM---i10VPN&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fi.nepulsed.org&sid=2d68a3ea032368b8#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%AE
