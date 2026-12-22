@@ -2,4 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.151:8443?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&sid=d4b7e8c1a9f2b3e5#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.175:8443?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&sid=d4b7e8c1a9f2b3e5#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.184:8443?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&sid=d4b7e8c1a9f2b3e5#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%B7
