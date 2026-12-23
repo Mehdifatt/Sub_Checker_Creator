@@ -2,6 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-trojan://3eb7c0bc-7e98-4eb2-bcda-a083b977c843@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#Blindvpn%3A%3A%F0%9F%87%B8%F0%9F%87%AA
-vless://eb11f13e-ac07-0002-95c2-4df2c4851e15@94.185.83.38:443?security=reality&encryption=none&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=brointelengence.com&sid=1c3e8241a8743df9#Blindvpn%3A%3A%F0%9F%87%B8%F0%9F%87%AA
+vless://ad3db5b6-8a0d-40f1-a5de-ccabc4673fec@56.228.123.231:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dkfakbac0oj2hswg6rnqde5rddvgkfpi2oc0nl8jln1lmb1g5yff3za28v0y1ht0c&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=aws56-010d.ir-learn.com&fp=chrome&type=ws&allowInsecure=0&sni=aws56-010d.ir-learn.com#Blindvpn%3A%3A%F0%9F%87%B8%F0%9F%87%AA
 vmess://eyJhZGQiOiI2Mi45My4xNjYuMTc0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQmxpbmR2cG46OvCfh7jwn4eqIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
