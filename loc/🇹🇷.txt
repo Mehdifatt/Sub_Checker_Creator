@@ -2,4 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://cfb33d8f-8d85-44f0-b568-b78825cf13d7@zs.karmatel.ir:8443?alpn=http%2F1.1%2Ch2%2Ch3&encryption=none&fp=chrome&host=vs1.karmatel.ir&path=%2F&security=tls&sni=&type=ws#Blindvpn%3A%3A%F0%9F%87%B9%F0%9F%87%B7
+vmess://eyJhZGQiOiIxNjguMjIyLjY2LjE1IiwiYWlkIjoiMCIsImFscG4iOiJoMixodHRwLzEuMSIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMTM3MSIsInBzIjoiQmxpbmR2cG46OvCfh7nwn4e3Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://b538377e-c372-414d-bd02-becfed21852f@162.159.249.219:443?path=/trn7TJz&security=tls&encryption=none&insecure=0&host=shazam.wbciran.com&fp=chrome&type=ws&allowInsecure=0&sni=shazam.wbciran.com#Blindvpn%3A%3A%F0%9F%87%B9%F0%9F%87%B7
