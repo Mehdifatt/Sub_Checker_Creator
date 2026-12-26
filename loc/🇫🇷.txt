@@ -2,5 +2,6 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.218:8443?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=adfstat.yandex.ru&sid=d4b7e8c1a9f2b3e5#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%B7
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.189.219:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.128.117.185:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%B7
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@57.128.126.34:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%B7
+vless://e4a56071-6cb0-4d14-9d51-81bfcc2e9f8d@aws51-d795.ir-learn.com:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dkqlld4ubec991hfqpsyt0ydqjjwcp76eg3wlz1h37ly54mr8glywp9ps5xb4cuta&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws51-d795.ir-learn.com#Blindvpn%3A%3A%F0%9F%87%AB%F0%9F%87%B7

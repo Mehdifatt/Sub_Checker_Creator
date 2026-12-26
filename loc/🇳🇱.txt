@@ -2,6 +2,5 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?path=%2Fvless%2F&security=&encryption=none&host=sc-thenetherlands1.09vpn.com&type=ws#Blindvpn%3A%3A%F0%9F%87%B3%F0%9F%87%B1
-vless://6e625826-8d8e-41d5-b661-159db01fc30c@198.105.112.30:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&pbk=J-YB9xKOF8dI1qha6Hyjpm9XUOcxb87RqGlqncgy3zU&sid=f40f9a1f47ea4429&type=tcp&headerType=none#Blindvpn%3A%3A%F0%9F%87%B3%F0%9F%87%B1
+vless://6e625826-8d8e-41d5-b661-159db01fc30c@198.105.112.30:443?security=reality&encryption=none&pbk=J-YB9xKOF8dI1qha6Hyjpm9XUOcxb87RqGlqncgy3zU&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=f40f9a1f47ea4429#Blindvpn%3A%3A%F0%9F%87%B3%F0%9F%87%B1
 vless://97e864de-1ea1-4b12-8196-f9c98c56d2b2@66.248.205.34:443?security=reality&encryption=none&pbk=ubwwgSSyLXMbD4Qq9EVDcekBJTa4FjqNWEaBbZ4M23o&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=bd35a069790bc427#Blindvpn%3A%3A%F0%9F%87%B3%F0%9F%87%B1
