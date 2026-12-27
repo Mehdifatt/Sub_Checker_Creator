@@ -2,4 +2,4 @@
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=76235908096; total=1486058684416; expire=1767212999
 
-vless://12a4595e-70f1-4bbe-8ae8-eae3363c4891@aisplay.ais.co.th:80?host=dz1wsoabehhmc.cloudfront.net&path=/ggf&security=none&sni=aisplay.ais.co.th&type=ws#Blindvpn%3A%3A%F0%9F%87%B9%F0%9F%87%AD
+vless://00f9eb23-97a7-45c2-84f5-2e977eb61a51@168.110.215.172:8443?encryption=none&security=none&type=ws&host=168.110.215.172&path=%2F#Blindvpn%3A%3A%F0%9F%87%AE%F0%9F%87%A9
